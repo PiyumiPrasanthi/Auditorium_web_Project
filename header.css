@@ -1,0 +1,169 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Poppins', sans-serif;
+  
+}
+/*navigation bar*/
+
+nav{
+    background-color: rgb(4, 53, 61);
+    display:flex;
+    flex-direction: row;
+    padding: 1.5rem;
+    justify-content: left;
+    align-items:center;
+}
+
+ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    align-items:center;
+    gap: 1rem;
+    font-size:20px;
+}  
+
+ul li a{
+  color: antiquewhite;
+  text-decoration:none;
+  font-size:18px;
+  padding: 7px 14px;
+  border-radius: 3px;  
+   
+
+}
+
+a:hover{
+  background: #0baae9;
+  transition: .5ms;
+}
+
+/*Slide*
+
+.slider {
+  margin: 10px;
+  width:611;
+  height: 500;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.images {
+  display: flex;
+  width: 100%;
+}
+
+.images img {
+  height: 500px;
+  width: 50%;
+  transition: all 0.15s ease;
+}
+
+.images input {
+  display: none;
+}
+
+.dots {
+  display: flex;
+  justify-content: center;
+  margin: 5px;
+}
+
+.dots label {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  border: solid #fff 3px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  margin: 5px;
+}
+
+.dots label:hover {background: #fff;}
+#img1:checked ~ .m1 {
+  margin-left: 0;
+}
+
+#img2:checked ~ .m2 {
+  margin-left: -100%;
+}
+
+#img3:checked ~ .m3 {
+  margin-left: -200%;
+}
+
+#img4:checked ~ .m4 {
+  margin-left: -300%;
+}
+
+/*contact*
+.location{
+  color: antiquewhite;
+  width: 80%;
+  margin:auto;
+  padding: 80px  0;
+}
+
+.location iframe{
+  width:100%;
+}
+
+.contact_us{
+  width: 80%;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 200px;
+}
+
+.contact_cal1{
+  flex-basis: 48%;
+  margin-bottom: 30px;
+  flex-direction:row;
+  align-items:center;
+}
+
+.contact_call{
+  flex-direction:row;
+  display: flex;
+  margin-left: 100px;
+  margin-bottom: 40px;
+  gap:20px;
+}
+
+.cal{
+  flex-direction:row;
+  display: flex;
+  margin-left: 100px;
+  margin-bottom: 40px;
+  gap:20px;
+}
+
+.mail{
+  flex-direction:row;
+  display: flex;
+  margin-left: 100px;
+  margin-bottom: 40px;
+  gap:20px;
+}
+
+.ico{
+  color:#233350;
+  
+}
+
+.col2 input,.col2 textarea{
+  width: 200%;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 17px;
+  outline: none;
+  border: 1px solid #162038;
+}
+
+
+

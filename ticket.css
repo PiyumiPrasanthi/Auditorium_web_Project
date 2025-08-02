@@ -1,0 +1,133 @@
+body{
+    width: 100%;
+    height: 400px;
+    margin: 0px;
+    padding: 0;
+    overflow-x: hidden;
+    background: #1D212B;
+    
+}
+.desktop{
+    width:1366px;
+    height:400px;
+    border:2px solid black;
+}
+.desktop >img{
+    width:100%;
+    height:100%;
+}
+  
+.tickets{
+    color: white;
+    font-family: Passion One, 'Source Sans Pro';
+    font-size: 12.8rem;
+    font-weight: 400;
+    height: 14.1rem;
+    text-align: center;
+    line-height: 1.1;
+    position: absolute;
+    top: 9rem;
+    white-space: nowrap;
+    width: 32.4rem;  
+}  
+
+
+.sec1 {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 2.5rem 8.8rem 25.65rem 5.4rem;
+    position: relative;
+    width: 100%;
+
+}
+.eventstext{
+    font-size: 60px;
+    font-weight: 600;
+    color: black;
+}
+
+.line{
+    background-color: black;
+    flex-shrink: 0;
+    height: 0.2rem;
+    margin-bottom: 2.3rem;
+    width: 60%;
+}
+.Carts{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    gap: 20px;
+}
+.EventCart{
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: row;
+    height: 400px;
+    position: relative;
+    background-color:rgb(17, 84, 88);
+    width: 100%;
+    
+}
+.Eventphoto{
+        height: 100%;
+        width:50%;
+}
+.E1{
+        border-bottom-left-radius: 2rem;
+        border-top-left-radius: 2rem;
+        height:100%;
+        width: 100%;
+}
+
+.E1:hover{
+  transform: scale(1.02);
+}
+.Eventdes {
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+}
+.Eventdetails{
+  margin-top: 25px;
+  margin-left: 20px;
+  text-align: justify;
+  height: 80%;
+}
+
+.text{
+        color: white;
+        font-weight: 400;
+        font-size: 16px;
+        text-align: left;
+}
+
+.Eventbutton{
+  border-radius: 2rem;
+        height: 40px;
+        margin-left: 100px;
+        top: 20px;
+        width: 50px;
+}
+
+.btn{
+        border-radius: 2rem;
+        background-color: rgb(160, 145, 15);
+        border: #ffff;
+        font-size: 20px;
+        font-weight: bold;
+        width:200px;
+        height: 50px;
+        
+}
+.btn:hover{
+  transform: scale(1.1);
+}
+
+      
+  
+  
